@@ -1,0 +1,22 @@
+{
+  "name": "same-people",
+  "version": "1.0.0",
+  "description": "Finds the plan the same people said yes to.",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "license": "MIT",
+  "author": "Victoria Esther (https://victoriaesther.com)",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "tsc",
+    "example": "node example.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
